@@ -1,7 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { CLE_TMDB, setReglage, supprimerReglage } from "@/lib/reglages";
+import { CLE_TMDB, setReglage, supprimerReglage } from "@/lib/server/reglages";
 import { nettoyerCle, tmdbFetch } from "@/lib/tmdb";
 
 export type EtatReglage = { ok: boolean; message: string } | null;

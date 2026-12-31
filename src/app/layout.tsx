@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, Figtree } from "next/font/google";
 import Link from "next/link";
 import "bootstrap/dist/css/bootstrap.min.css";
-import "./globals.css";
-import NavLinks from "@/components/NavLinks";
-import ThemeToggle from "@/components/ThemeToggle";
+import "@/styles/globals.css";
+import NavLinks from "@/components/layout/Nav";
+import ThemeToggle from "@/components/layout/ThemeToggle";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display" });
 const corps = Figtree({ subsets: ["latin"], variable: "--font-body" });

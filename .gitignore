@@ -3,3 +3,8 @@ node_modules
 prisma/dev.db
 prisma/dev.db-journal
 .env
+*.tsbuildinfo
+next-env.d.ts
+src/generated/
+data/
+*.db

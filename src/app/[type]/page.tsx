@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Prisma } from "@prisma/client";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 import { TYPES, type Slug } from "@/lib/config";
-import type { Item } from "@/lib/types";
-import AjoutBar from "@/components/AjoutBar";
-import FiltresBar from "@/components/FiltresBar";
-import MediaWall from "@/components/MediaWall";
+import type { Item } from "@/types/index";
+import AjoutBar from "@/components/media/AjoutBar";
+import FiltresBar from "@/components/media/FiltresBar";
+import MediaWall from "@/components/media/MediaWall";
 
 export const dynamic = "force-dynamic";
 

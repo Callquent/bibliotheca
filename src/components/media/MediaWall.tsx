@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { Slug } from "@/lib/config";
-import type { Item, Labels } from "@/lib/types";
+import type { Item, Labels } from "@/types/index";
 import DetailDialog from "./DetailDialog";
 import Poster from "./Poster";
 

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getCleTmdb } from "@/lib/reglages";
+import { getCleTmdb } from "@/lib/server/reglages";
 import { tmdbFetch } from "@/lib/tmdb";
 
 export type Suggestion = {

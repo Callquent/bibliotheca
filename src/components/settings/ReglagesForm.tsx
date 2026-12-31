@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState } from "react";
-import { sauvegarderCleTmdb, type EtatReglage } from "@/app/reglages/actions";
+import { sauvegarderCleTmdb, type EtatReglage } from "@/lib/actions/settings";
 
 export default function ReglagesForm({ apercu }: { apercu: string | null }) {
   const [etat, action, enCours] = useActionState<EtatReglage, FormData>(

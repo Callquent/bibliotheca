@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, useTransition } from "react";
 import type { Suggestion } from "@/app/api/recherche/route";
-import { ajouterMedia } from "@/app/actions";
+import { ajouterMedia } from "@/lib/actions/media";
 
 type Props = { slug: string; placeholder: string; listeLabel: string };
 type Toast = { ok: boolean; message: string } | null;

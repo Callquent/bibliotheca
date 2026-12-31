@@ -1,5 +1,5 @@
-import ReglagesForm from "@/components/ReglagesForm";
-import { getCleTmdb } from "@/lib/reglages";
+import ReglagesForm from "@/components/settings/ReglagesForm";
+import { getCleTmdb } from "@/lib/server/reglages";
 
 export const dynamic = "force-dynamic";
 

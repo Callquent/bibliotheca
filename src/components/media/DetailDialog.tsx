@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { mettreAJour, supprimerMedia } from "@/app/actions";
+import { mettreAJour, supprimerMedia } from "@/lib/actions/media";
 import type { Slug } from "@/lib/config";
-import type { Item, Labels } from "@/lib/types";
+import type { Item, Labels } from "@/types/index";
 import Poster from "./Poster";
 import Stars from "./Stars";
 

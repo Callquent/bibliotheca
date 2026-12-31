@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 import { TYPES, type Slug } from "@/lib/config";
-import Poster from "@/components/Poster";
+import Poster from "@/components/media/Poster";
 
 export const dynamic = "force-dynamic";
 

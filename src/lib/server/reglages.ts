@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 
 export const CLE_TMDB = "tmdb_api_key";
 
