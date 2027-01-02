@@ -81,25 +81,28 @@ export default async function MediaPage({
 
       {total > 0 && <FiltresBar key={statut} />}
 
-      {items.length > 0 ? (
-        <MediaWall
-          items={items}
-          slug={slug as Slug}
-          labels={{
-            auteurLabel: cfg.auteurLabel,
-            marquerFait: cfg.marquerFait,
-            remettre: `Remettre dans « ${cfg.aFaire} »`,
-          }}
-        />
-      ) : (
-        <p className="empty">
-          {q
+      {q && items.length > 0 && (
+        <p className="muted small">
+          {items.length} résultat{items.length > 1 ? "s" : ""} pour « {q} »
+        </p>
+      )}
+
+      <MediaWall
+        items={items}
+        slug={slug as Slug}
+        labels={{
+          auteurLabel: cfg.auteurLabel,
+          marquerFait: cfg.marquerFait,
+          remettre: `Remettre dans « ${cfg.aFaire} »`,
+        }}
+        vide={
+          q
             ? `Aucun résultat pour « ${q} ».`
             : statut === "A_FAIRE"
             ? `Ta liste « ${cfg.aFaire.toLowerCase()} » est vide. Cherche un titre ci-dessus pour l’ajouter.`
-            : `Rien dans « ${cfg.fait.toLowerCase()} » pour l’instant. Ouvre un titre de ta liste et marque-le comme terminé.`}
-        </p>
-      )}
+            : `Rien dans « ${cfg.fait.toLowerCase()} » pour l’instant. Marque un titre de ta liste comme terminé.`
+        }
+      />
     </div>
   );
 }

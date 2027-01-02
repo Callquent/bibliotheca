@@ -13,14 +13,18 @@ export default function ReglagesForm({ apercu }: { apercu: string | null }) {
     <form action={action} className="card panel-plain">
       <div className="card-body">
         <h2 className="h5">TMDB (films)</h2>
-        <p className="text-muted small mb-3">
-          Sert à récupérer les affiches et les réalisateurs. Jeton « API Read Access Token » (v4)
-          ou clé « API Key » (v3), à créer sur{" "}
-          <a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noreferrer">
-            themoviedb.org/settings/api
-          </a>
-          .
-        </p>
+        <p className="text-muted small mb-2">Facultatif : sert à récupérer les affiches et les réalisateurs.</p>
+        <ol className="steps small">
+          <li>
+            Ouvre{" "}
+            <a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noreferrer">
+              themoviedb.org/settings/api
+            </a>
+            .
+          </li>
+          <li>Copie le jeton « API Read Access Token » (v4) ou la clé « API Key » (v3).</li>
+          <li>Colle-le ci-dessous puis enregistre.</li>
+        </ol>
 
         <p className="mb-2">
           État :{" "}

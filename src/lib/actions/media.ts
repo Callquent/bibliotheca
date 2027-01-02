@@ -68,3 +68,12 @@ export async function supprimerMedia(slug: string, id: number) {
   await prisma.media.delete({ where: { id } });
   rafraichir(slug);
 }
+
+// Action rapide depuis la grille : la note et le commentaire sont conservés
+export async function changerStatut(slug: string, id: number, termine: boolean) {
+  await prisma.media.update({
+    where: { id },
+    data: termine ? { statut: "FAIT", termineLe: new Date() } : { statut: "A_FAIRE", termineLe: null },
+  });
+  rafraichir(slug);
+}
